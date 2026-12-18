@@ -91,7 +91,7 @@
         <dependency>
             <groupId>org.codehaus.jettison</groupId>
             <artifactId>jettison</artifactId>
-            <version>1.5.7</version>
+            <version>1.5.8</version>
         </dependency>
         <!-- exclude spring-jcl to use slf4j instead, https://jira.spring.io/browse/SPR-16062 -->
         <dependency>
