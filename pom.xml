@@ -25,7 +25,7 @@
         <!-- The Cantara parent pins 1.8; Jetty 12 and Spring 6 are Java 17. -->
         <jdk.version>17</jdk.version>
         <jersey.version>3.1.12</jersey.version>
-        <spring.version>6.2.19</spring.version>
+        <spring.version>7.0.12</spring.version>
         <jetty.version>12.1.16</jetty.version>
         <aws.version>1.12.797</aws.version>
         <slf4j.version>2.0.20</slf4j.version>
@@ -300,8 +300,8 @@
                                     </manifestEntries>
                                 </transformer>
 
-                                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer" />
-                                <transformer implementation="org.apache.maven.plugins.shade.resource.ComponentsXmlResourceTransformer" />
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ComponentsXmlResourceTransformer"/>
                                 <transformer implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
                                     <resource>META-INF/spring.schemas</resource>
                                 </transformer>
